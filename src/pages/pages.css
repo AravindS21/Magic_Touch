@@ -1,0 +1,118 @@
+.about-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.75rem);
+  align-items: center;
+}
+
+.about-copy p + p {
+  margin-top: 1rem;
+}
+
+.about-card-frame {
+  background-color: var(--color-white);
+  padding: 0.9rem;
+  border: 1px solid var(--color-border-gold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.about-card-frame img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.about-pillar {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-top: 3px solid var(--color-burgundy);
+  border-radius: var(--radius-md);
+  padding: 1.65rem;
+}
+
+.about-pillar h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.studio-lookbook-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.lookbook-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.lookbook-card__img {
+  width: 100%;
+  aspect-ratio: 3 / 3.6;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.lookbook-card__body {
+  padding: 1.35rem;
+}
+
+.lookbook-card__body h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.45rem;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.process-step {
+  background-color: rgba(255, 249, 243, 0.08);
+  border: 1px solid rgba(212, 175, 98, 0.35);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.process-step__num {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-champagne-gold);
+  margin-bottom: 0.5rem;
+}
+
+.process-step h3 {
+  color: var(--color-white);
+  font-size: 1.18rem;
+  margin-bottom: 0.45rem;
+}
+
+.process-step p {
+  font-size: 0.9rem;
+  color: rgba(255, 249, 243, 0.84);
+}
+
+@media (min-width: 720px) {
+  .about-pillars,
+  .studio-lookbook-grid,
+  .process-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .about-split {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+}

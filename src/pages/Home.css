@@ -1,0 +1,317 @@
+/* Section 2: Welcome to Magic Touch */
+.welcome-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.welcome-visual {
+  position: relative;
+}
+
+.welcome-frame {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border-gold);
+  box-shadow: var(--shadow-card);
+  background-color: var(--color-white);
+  padding: 0.75rem;
+}
+
+.welcome-frame__img {
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 4px;
+}
+
+.welcome-badge {
+  position: relative;
+  margin-top: 0.85rem;
+  padding: 0.9rem 1.15rem;
+  background-color: var(--color-warm-ivory);
+  border-left: 3px solid var(--color-champagne-gold);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.welcome-badge__title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-burgundy);
+}
+
+.welcome-badge__sub {
+  font-size: 0.8rem;
+  color: var(--color-muted-text);
+}
+
+.welcome-copy p + p {
+  margin-top: 1rem;
+}
+
+.welcome-highlights {
+  margin-top: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.welcome-highlight {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--color-dark-wine);
+}
+
+.welcome-highlight__icon {
+  color: var(--color-burgundy);
+  flex-shrink: 0;
+}
+
+.welcome-actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+/* Section 3: Signature Services */
+.services-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: 2.5rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Section 4: Bridal Studio */
+.bridal-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  align-items: center;
+}
+
+.bridal-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-block: 1.75rem 2rem;
+}
+
+.bridal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  background-color: rgba(255, 249, 243, 0.06);
+  border: 1px solid rgba(212, 175, 98, 0.3);
+  border-radius: var(--radius-sm);
+}
+
+.bridal-item__icon {
+  color: var(--color-champagne-gold);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.bridal-item__title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-white);
+  margin-bottom: 0.15rem;
+}
+
+.bridal-item__desc {
+  font-size: 0.85rem;
+  color: rgba(255, 249, 243, 0.78);
+}
+
+.bridal-collage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bridal-photo-card {
+  border: 1px solid rgba(212, 175, 98, 0.55);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-burgundy-deep);
+}
+
+.bridal-photo-card--tall {
+  grid-row: span 2;
+}
+
+.bridal-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  min-height: 190px;
+}
+
+/* Section 5: Why Choose Magic Touch */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.feature-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-champagne-gold);
+}
+
+.feature-card__icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--color-warm-ivory);
+  border: 1px solid var(--color-border-gold);
+  color: var(--color-burgundy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.1rem;
+}
+
+.feature-card__title {
+  font-size: 1.2rem;
+  color: var(--color-burgundy);
+  margin-bottom: 0.5rem;
+}
+
+.feature-card__desc {
+  font-size: 0.91rem;
+  color: var(--color-body-text);
+}
+
+/* Section 7: Special Offers */
+.offers-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.offer-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-gold);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.offer-card__tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-burgundy);
+  margin-bottom: 0.55rem;
+}
+
+.offer-card__title {
+  font-size: 1.38rem;
+  color: var(--color-burgundy);
+  margin-bottom: 0.65rem;
+}
+
+.offer-card__desc {
+  font-size: 0.92rem;
+  color: var(--color-body-text);
+}
+
+.offer-card__list {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--color-dark-wine);
+}
+
+.offer-card__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.offer-card__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-champagne-gold);
+  flex-shrink: 0;
+}
+
+.offers-footer-cta {
+  margin-top: 2.25rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .welcome-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-grid,
+  .features-grid,
+  .offers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bridal-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .welcome-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+  }
+
+  .services-grid,
+  .features-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .bridal-layout {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .offers-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
